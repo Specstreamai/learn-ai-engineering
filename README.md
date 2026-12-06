@@ -81,6 +81,7 @@ A comprehensive collection of free resources to learn everything about AI/ML, LL
 - [Anthropic](https://docs.anthropic.com/en/docs/overview)
 - [Gemini - Google](https://ai.google.dev/gemini-api/docs)
 - [Groq - Inference](https://groq.com/)
+- [SpecStream MCP](https://specstream.ai/docs) : Hosted MCP server and API for live web search, URL extraction, and searching 13.8M+ ready CSV datasets.
 
 ### LLM Tools & Frameworks
 - [LangChain](https://www.langchain.com/)
